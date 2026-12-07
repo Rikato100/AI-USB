@@ -39,13 +39,16 @@ To make this work, you must build the folder structure on your USB drive and dow
 3. Wait for it to say "Install complete." Copy the files from `C:\Users\YOUR_NAME\AppData\Local\Programs\Ollama` into a folder on your USB named `app`.
 
 ### Step 2: Create the Folder Structure
-Your USB drive should look exactly like this:
+Create a main folder called `AI-USB` on your USB drive. Inside it, create the rest. Your USB drive should look exactly like this:
 ```text
 Your-USB-Drive/
-├── app/          <-- (Put the Ollama files here)
-├── models/       <-- (The AI brains will download here)
-├── chats/        <-- (Put all the CHAT-*.bat files from this repo here)
-└── START-AI.bat  <-- (Put this file in the main folder)
+├── (Your normal school files)
+├── (Your pictures and videos)
+└── AI-USB/               <-- (The main folder)
+    ├── app/              <-- (Put the Ollama files here)
+    ├── models/           <-- (The AI brains will download here)
+    ├── chats/            <-- (Put all the CHAT-*.bat files from this repo here)
+    └── START-AI.bat      <-- (Put this file in the AI-USB folder)
 ```
 
 ### Step 3: Download the AI Models (Crucial Step)
