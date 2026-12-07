@@ -1,10 +1,3 @@
-Here is your complete, updated `README.md`. 
-
-I have merged the GitHub version with the troubleshooting, the setup steps, and the folder structure. **You can just copy this entire block, go to your GitHub repository, click the pencil icon (Edit) on your `README.md`, delete what's there, and paste this in.**
-
-***
-
-```markdown
 # 🧠 Portable Offline AI USB
 
 Turn any standard USB drive into a plug-and-play, fully offline AI workstation. 
