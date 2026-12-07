@@ -82,4 +82,3 @@ set OLLAMA_MODELS=X:\YOUR-FOLDER\models
 
 ---
 *Disclaimer: This project uses [Ollama](https://ollama.com/) as the backend engine. All models are subject to their respective licenses.*
-```
